@@ -1,0 +1,33 @@
+{
+  "providers": {
+    "gall": {
+      "baseUrl": "http://127.0.0.1:9940/v1",
+      "api": "openai-completions",
+      "apiKey": "local",
+      "compat": {
+        "supportsDeveloperRole": false,
+        "supportsUsageInStreaming": true,
+        "maxTokensField": "max_tokens",
+        "thinkingFormat": "reasoning_effort"
+      },
+      "models": [
+        {
+          "id": "inkling-2-mini",
+          "name": "Inkling 2 Mini (Gall IQ3_XXS, 100k)",
+          "reasoning": true,
+          "input": [
+            "text"
+          ],
+          "contextWindow": 102400,
+          "maxTokens": 16384,
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0
+          }
+        }
+      ]
+    }
+  }
+}

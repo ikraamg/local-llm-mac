@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- Starts Gall at login. Replace HOME_DIR with your home folder (echo $HOME). -->
+<plist version="1.0">
+<dict>
+  <key>Label</key><string>com.local.gall</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>HOME_DIR/.cargo/bin/gall</string>
+    <string>up</string><string>102400</string><string>--idle-unload</string><string>300</string>
+  </array>
+  <key>RunAtLoad</key><true/>
+  <key>AbandonProcessGroup</key><true/>
+  <key>StandardOutPath</key><string>HOME_DIR/.cache/gall/launchd.log</string>
+  <key>StandardErrorPath</key><string>HOME_DIR/.cache/gall/launchd.log</string>
+</dict>
+</plist>

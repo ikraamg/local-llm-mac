@@ -1,0 +1,5 @@
+{
+  "defaultProvider": "gall",
+  "defaultModel": "inkling-2-mini",
+  "defaultThinkingLevel": "low"
+}

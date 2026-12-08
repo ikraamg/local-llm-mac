@@ -1,0 +1,14 @@
+[
+  {"q": "How many trailing zeros does 100! have? End with 'Answer: <number>'.", "a": "24"},
+  {"q": "What is the sum of the digits of 2^15? End with 'Answer: <number>'.", "a": "26"},
+  {"q": "How many integers from 1 to 1000 inclusive are divisible by none of 2, 3 and 5? End with 'Answer: <number>'.", "a": "266"},
+  {"q": "What is the smallest positive integer n such that n! is divisible by 1000? End with 'Answer: <number>'.", "a": "15"},
+  {"q": "How many distinct arrangements of the letters of BANANA are there? End with 'Answer: <number>'.", "a": "60"},
+  {"q": "What is the remainder when 3^100 is divided by 13? End with 'Answer: <number>'.", "a": "3"},
+  {"q": "What is the sum of all positive divisors of 360? End with 'Answer: <number>'.", "a": "1170"},
+  {"q": "How many shortest lattice paths go from (0,0) to (6,4) using unit steps right or up? End with 'Answer: <number>'.", "a": "210"},
+  {"q": "Three fair six-sided dice are rolled. In how many of the 216 equally likely outcomes is the sum exactly 10? End with 'Answer: <number>'.", "a": "27"},
+  {"q": "What are the last two digits of 7^2026, as a number? End with 'Answer: <number>'.", "a": "49"},
+  {"q": "How many diagonals does a convex polygon with 20 sides have? End with 'Answer: <number>'.", "a": "170"},
+  {"q": "Solve for x: log base 2 of x plus log base 4 of x equals 9. End with 'Answer: <number>'.", "a": "64"}
+]
